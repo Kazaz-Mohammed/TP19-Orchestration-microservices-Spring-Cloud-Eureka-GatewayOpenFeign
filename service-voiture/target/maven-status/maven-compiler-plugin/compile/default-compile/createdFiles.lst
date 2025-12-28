@@ -1,0 +1,8 @@
+com\example\servicevoiture\VoitureApplication.class
+com\example\servicevoiture\config\DataInitializer.class
+com\example\servicevoiture\controllers\VoitureController.class
+com\example\servicevoiture\model\Client.class
+com\example\servicevoiture\services\ClientService.class
+com\example\servicevoiture\repositories\VoitureRepository.class
+com\example\servicevoiture\services\VoitureService.class
+com\example\servicevoiture\entities\Voiture.class

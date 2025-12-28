@@ -1,0 +1,5 @@
+com\example\serviceclient\controllers\ClientController.class
+com\example\serviceclient\entities\Client.class
+com\example\serviceclient\config\DataInitializer.class
+com\example\serviceclient\ClientApplication.class
+com\example\serviceclient\repositories\ClientRepository.class
